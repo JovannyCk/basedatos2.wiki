@@ -27,7 +27,8 @@ nomaxvalue;
 create or replace PROCEDURE guardar_tarjeta(
 my_id_tarjeta OUT INTEGER,
 my_nombre IN VARCHAR2,
-my_diacorte IN FLOAT)AS
+my_diacorte IN FLOAT)
+AS
 BEGIN 
 SELECT sec_tarjeta.NEXTVAL INTO my_id_tarjeta FROM DUAL;
 INSERT INTO tarjeta VALUES(
